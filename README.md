@@ -12,7 +12,7 @@
 
 <div align="center">
   <img
-    src="https://iili.io/ooRNr12.png"
+    src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYm9zcXd3OGpqNjR5NHhiMXRxZzRvM21hNGl1c3A4YW9kN2tzbTdhMiZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif"
     width="100%"
     alt="Gradient header"
   />
